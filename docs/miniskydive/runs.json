@@ -1,0 +1,341 @@
+[
+  {
+    "model": "gpt-5.6-luna",
+    "status": "completed",
+    "elapsed_ms": 11099,
+    "receiver": [
+      "down",
+      "up 390.0 120.0 hit 1",
+      "down",
+      "up 90.0 120.0 hit 2"
+    ],
+    "green": true,
+    "exact": true,
+    "events": [
+      {
+        "ms": 2670,
+        "type": "action.result",
+        "data": {
+          "step": 1,
+          "raw": "click 780 240 left",
+          "verb": "click",
+          "args": {
+            "x": 780,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 50.51,
+          "simulated": false,
+          "ts": "2026-12-31 00:33:14.915"
+        }
+      },
+      {
+        "ms": 3199,
+        "type": "frame.captured",
+        "data": {
+          "seq": 2,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_1"
+        }
+      },
+      {
+        "ms": 5541,
+        "type": "action.result",
+        "data": {
+          "step": 2,
+          "raw": "click 180 240 left",
+          "verb": "click",
+          "args": {
+            "x": 180,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 40.16,
+          "simulated": false,
+          "ts": "2026-12-31 00:33:17.787"
+        }
+      },
+      {
+        "ms": 6022,
+        "type": "frame.captured",
+        "data": {
+          "seq": 3,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_2"
+        }
+      },
+      {
+        "ms": 8569,
+        "type": "action.result",
+        "data": {
+          "step": 3,
+          "raw": "done \"All tiles are green and COMPLETE is visible.\"",
+          "verb": "done",
+          "args": {
+            "text": "All tiles are green and COMPLETE is visible."
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 0.0,
+          "simulated": true,
+          "ts": "2026-12-31 00:33:20.814"
+        }
+      },
+      {
+        "ms": 11098,
+        "type": "reflection.json",
+        "data": {
+          "step": 3,
+          "decision": {
+            "task_completed": true,
+            "should_continue": false,
+            "next_action_plan": ""
+          },
+          "elapsed_ms": 2524.5,
+          "has_reasoning": false
+        }
+      },
+      {
+        "ms": 11099,
+        "type": "task.completed",
+        "data": {
+          "status": "completed",
+          "goal": "Click the red tile once. Look at the updated screenshot before your next action. Then click the blue tile once. Finish when all tiles are green and COMPLETE is visible. Use a single click per step. Do not click gray or green tiles.",
+          "total_steps": 3
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "status": "completed",
+    "elapsed_ms": 11578,
+    "receiver": [
+      "down",
+      "up 90.0 120.0 hit 1",
+      "down",
+      "up 240.0 120.0 hit 2"
+    ],
+    "green": true,
+    "exact": true,
+    "events": [
+      {
+        "ms": 2520,
+        "type": "action.result",
+        "data": {
+          "step": 1,
+          "raw": "click 180 240 left",
+          "verb": "click",
+          "args": {
+            "x": 180,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 43.84,
+          "simulated": false,
+          "ts": "2026-12-31 00:33:35.970"
+        }
+      },
+      {
+        "ms": 3019,
+        "type": "frame.captured",
+        "data": {
+          "seq": 2,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_1"
+        }
+      },
+      {
+        "ms": 5732,
+        "type": "action.result",
+        "data": {
+          "step": 2,
+          "raw": "click 480 240 left",
+          "verb": "click",
+          "args": {
+            "x": 480,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 71.73,
+          "simulated": false,
+          "ts": "2026-12-31 00:33:39.181"
+        }
+      },
+      {
+        "ms": 6321,
+        "type": "frame.captured",
+        "data": {
+          "seq": 3,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_2"
+        }
+      },
+      {
+        "ms": 8655,
+        "type": "action.result",
+        "data": {
+          "step": 3,
+          "raw": "done \"All tiles are green and COMPLETE is visible.\"",
+          "verb": "done",
+          "args": {
+            "text": "All tiles are green and COMPLETE is visible."
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 0.0,
+          "simulated": true,
+          "ts": "2026-12-31 00:33:42.105"
+        }
+      },
+      {
+        "ms": 11575,
+        "type": "reflection.json",
+        "data": {
+          "step": 3,
+          "decision": {
+            "task_completed": true,
+            "should_continue": false,
+            "next_action_plan": ""
+          },
+          "elapsed_ms": 2907.9,
+          "has_reasoning": false
+        }
+      },
+      {
+        "ms": 11578,
+        "type": "task.completed",
+        "data": {
+          "status": "completed",
+          "goal": "Click the red tile once. Look at the updated screenshot before your next action. Then click the blue tile once. Finish when all tiles are green and COMPLETE is visible. Use a single click per step. Do not click gray or green tiles.",
+          "total_steps": 3
+        }
+      }
+    ]
+  },
+  {
+    "model": "gpt-5.6-luna",
+    "status": "completed",
+    "elapsed_ms": 14515,
+    "receiver": [
+      "down",
+      "up 240.0 120.0 hit 1",
+      "down",
+      "up 390.0 120.0 hit 2"
+    ],
+    "green": true,
+    "exact": true,
+    "events": [
+      {
+        "ms": 4076,
+        "type": "action.result",
+        "data": {
+          "step": 1,
+          "raw": "click 480 240 left",
+          "verb": "click",
+          "args": {
+            "x": 480,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 1454.76,
+          "simulated": false,
+          "ts": "2026-12-31 00:34:15.132"
+        }
+      },
+      {
+        "ms": 5053,
+        "type": "frame.captured",
+        "data": {
+          "seq": 2,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_1"
+        }
+      },
+      {
+        "ms": 7739,
+        "type": "action.result",
+        "data": {
+          "step": 2,
+          "raw": "click 780 240 left",
+          "verb": "click",
+          "args": {
+            "x": 780,
+            "y": 240,
+            "button": "left"
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 656.86,
+          "simulated": false,
+          "ts": "2026-12-31 00:34:18.794"
+        }
+      },
+      {
+        "ms": 9156,
+        "type": "frame.captured",
+        "data": {
+          "seq": 3,
+          "width": 960,
+          "height": 480,
+          "label": "after_step_2"
+        }
+      },
+      {
+        "ms": 12145,
+        "type": "action.result",
+        "data": {
+          "step": 3,
+          "raw": "done \"All tiles are green and COMPLETE is visible.\"",
+          "verb": "done",
+          "args": {
+            "text": "All tiles are green and COMPLETE is visible."
+          },
+          "ok": true,
+          "error": null,
+          "elapsed_ms": 0.0,
+          "simulated": true,
+          "ts": "2026-12-31 00:34:23.201"
+        }
+      },
+      {
+        "ms": 14513,
+        "type": "reflection.json",
+        "data": {
+          "step": 3,
+          "decision": {
+            "task_completed": true,
+            "should_continue": false,
+            "next_action_plan": ""
+          },
+          "elapsed_ms": 2356.3,
+          "has_reasoning": false
+        }
+      },
+      {
+        "ms": 14515,
+        "type": "task.completed",
+        "data": {
+          "status": "completed",
+          "goal": "Click the red tile once. Look at the updated screenshot before your next action. Then click the blue tile once. Finish when all tiles are green and COMPLETE is visible. Use a single click per step. Do not click gray or green tiles.",
+          "total_steps": 3
+        }
+      }
+    ]
+  }
+]

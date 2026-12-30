@@ -1,0 +1,67 @@
+[build-system]
+requires = ["uv_build>=0.10.11,<0.11"]
+build-backend = "uv_build"
+
+[project]
+name = "auv-py"
+version = "0.1.0a3"
+description = "Async Python client for AUV daemons and computer-use runners"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: AsyncIO",
+    "Programming Language :: Python :: 3 :: Only",
+    "Typing :: Typed",
+]
+dependencies = [
+    "googleapis-common-protos>=1.70,<2",
+    "grpcio>=1.76,<2",
+    "protobuf>=6.31.1,<8",
+]
+
+[project.optional-dependencies]
+web = ["aiohttp>=3.12,<4"]
+windows = [
+    "h2>=4.2,<5",
+]
+
+[dependency-groups]
+dev = [
+    "aiohttp>=3.12,<4",
+    "h2>=4.2,<5",
+    "pytest>=8.4",
+    "pytest-asyncio>=1.1",
+    "ruff>=0.14",
+    "ty>=0.0.20",
+    "types-protobuf>=7.37.0.20261227",
+]
+codegen = ["grpcio-tools==1.76.0"]
+
+[tool.uv.build-backend]
+module-name = "auv"
+source-include = ["scripts/**", "examples/**", "tests/**", "docs/**"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["src/auv/api"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F", "I", "UP", "B", "ASYNC", "ANN", "RUF",
+    "C4", "PERF", "PIE", "SIM",
+    "T10", "PGH003", "PGH004",
+    # Keep runtime annotation imports available for SDK introspection.
+    "TC004", "TC005", "TC006", "TC007", "TC010",
+]
+
+[tool.ty.src]
+exclude = ["src/auv/api"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
